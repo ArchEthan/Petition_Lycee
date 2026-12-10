@@ -21,8 +21,7 @@ export default async function RootLayout({ children }) {
               </>
             ) : (
               <>
-                <Link href="/login">Connexion</Link>
-                <Link href="/register">Inscription</Link>
+                <Link href="/login">Se connecter</Link>
               </>
             )}
           </nav>

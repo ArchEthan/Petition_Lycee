@@ -19,3 +19,4 @@ button.ghost{background:none;color:#2f4ed8;padding:0}
 @media(prefers-color-scheme:dark){
 body{background:#14161c;color:#eceef5}header,.card{background:#1d2029;border-color:#2c3040}
 .logo{color:#eceef5}a{color:#8ea2ff}input,textarea{background:#14161c;color:inherit;border-color:#2c3040}.err{background:#3b1613}}
+.btn{display:inline-flex;align-items:center;gap:10px;align-self:start;background:#fff;color:#1c1e26!important;border:1px solid #8c8c8c;border-radius:6px;padding:10px 16px;font-weight:600}
